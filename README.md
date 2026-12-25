@@ -1,13 +1,13 @@
 <div align="center">
 
-# Karma｜Aniimo (work with Steam | Client Launcher untested)
+# Karma｜Aniimo
+(Work with Steam | Client Launcher untested)
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZBDxBmh2s)
 
 <br>
 
 ![Preview](docs/preview.jpg)
-
 </div>
 
 ## Features
